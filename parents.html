@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sporevo — Get notified</title>
+  <meta name="description" content="Find, compare and book sports camps in the Okanagan, all in one place. Be the first to know when camps go live.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1E51F2">
+  <link rel="icon" type="image/svg+xml" href="assets/logoMark.svg">
+  <link rel="preload" href="assets/fonts/Satoshi-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Sporevo">
+        <img class="logo__mark" src="assets/logoMark.svg" alt="">
+        <img class="logo__word" src="assets/logoWord.svg" alt="Sporevo">
+      </a>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm" href="parents.html">For parents</a>
+        <a class="btn btn--outline btn--sm" href="coaches.html">For coaches</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page__grid">
+      <section class="page__content">
+        <div class="page__col">
+          <a class="back" href="index.html"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M9 2.5 4.5 7 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</a>
+          <h1>Give them memories that last a lifetime.</h1>
+          <div class="page__intro">
+            <p>No more digging through ten websites, Facebook groups and bulletin boards. We’re gathering sports camps from Vernon to Penticton so you can find the right one for your kids, by sport and location.</p>
+            <p class="lede">Be the first to know: leave us your email and we’ll tell you as soon as camps are live.</p>
+          </div>
+
+          <div class="form-card">
+            <!-- Brevo: put the form endpoint in data-endpoint to send submissions -->
+            <form class="form" data-sporevo-form data-endpoint="" novalidate>
+          <div class="field">
+            <label for="p-name">First, what’s your name?</label>
+            <input class="input" id="p-name" name="fields[PRENOM]" type="text" placeholder="My name" required autocomplete="given-name" aria-describedby="p-name-err">
+            <p class="field__error" id="p-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="p-email">Email</label>
+            <input class="input" id="p-email" name="fields[email]" type="email" placeholder="you@gmail.com" required autocomplete="email" aria-describedby="p-email-err">
+            <p class="field__error" id="p-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field field--full">
+            <label for="p-region">Where do you live?</label>
+            <select class="select" id="p-region" name="fields[REGION_OKANAGAN]" required aria-describedby="p-region-err">
+              <option value="" disabled selected>Select your area</option>
+              <option>Central Okanagan (Kelowna, West Kelowna, Lake Country, Peachland)</option>
+              <option>North Okanagan (Vernon, Coldstream, Armstrong…)</option>
+              <option>South Okanagan (Penticton, Summerland, Oliver, Osoyoos…)</option>
+              <option>Visiting the Okanagan</option>
+              <option>Other</option>
+            </select>
+            <p class="field__error" id="p-region-err" aria-live="polite"></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="fields[OPT_IN]" value="true" required aria-describedby="optin-err">
+            <span class="check__box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><span class="check__text">I agree to receive emails from Sporevo about sports camps in the Okanagan. I can unsubscribe at any time.</span><span class="field__error" id="optin-err" aria-live="polite"></span></span>
+          </label>
+          <div class="form__actions">
+                <button class="btn btn--primary" type="submit">Notify me</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <div class="page__visual">
+        <img src="assets/family.webp" alt="Parent and kids with sports gear checking a phone">
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div>
+          <p class="footer__label">About Sporevo</p>
+          <p class="footer__legal">
+            Sporevo is a trade name of VeGas Conseil Inc., PO Box 425, Summerland, BC V0H&nbsp;1Z0,
+            <a href="mailto:info@sporevo.com">info@sporevo.com</a>. The information you share with us is used only to send you these communications, suggest camps near you or help you list your camp. It is never sold. You can withdraw your consent at any time using the unsubscribe link in every email, or by writing to
+            <a href="mailto:confidentiality@sporevo.com">confidentiality@sporevo.com</a>.
+          </p>
+        </div>
+        <div class="footer__contact">
+          <p class="footer__label">Get started</p>
+          <a href="parents.html">For parents</a>
+          <a href="coaches.html">For coaches</a>
+          <a href="mailto:info@sporevo.com">Contact us</a>
+        </div>
+      </div>
+
+      <img class="footer__word" src="assets/footerWord.svg" width="1287" height="273" alt="" aria-hidden="true">
+      <div class="footer__spacer"></div>
+
+      <div class="footer__bottom">
+        <div class="footer__meta">
+          <span>© 2026 Sporevo. All rights reserved.</span>
+        </div>
+        <span class="pill-canada"><img src="assets/maple.svg" alt="">Proudly Canadian</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/forms.js"></script>
+</body>
+</html>

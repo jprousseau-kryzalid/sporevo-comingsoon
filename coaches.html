@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sporevo — List your camp</title>
+  <meta name="description" content="List your sports camp on Sporevo and reach Okanagan parents looking for an activity near home.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1E51F2">
+  <link rel="icon" type="image/svg+xml" href="assets/logoMark.svg">
+  <link rel="preload" href="assets/fonts/Satoshi-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Sporevo">
+        <img class="logo__mark" src="assets/logoMark.svg" alt="">
+        <img class="logo__word" src="assets/logoWord.svg" alt="Sporevo">
+      </a>
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm" href="parents.html">For parents</a>
+        <a class="btn btn--outline btn--sm" href="coaches.html">For coaches</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page__grid">
+      <section class="page__content">
+        <div class="page__col">
+          <a class="back" href="index.html"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M9 2.5 4.5 7 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</a>
+          <h1>Fill your camps. Grow your sport.</h1>
+          <div class="page__intro">
+            <p>You’re passionate about coaching, but marketing takes time you don’t have. Sporevo puts your camp in front of Okanagan parents who are actively looking for an activity near home. A great week at camp can be the start of a full season with your club.</p>
+            <p class="lede">We care about your success: listing is simple, and we’ll help you get set up.</p>
+          </div>
+
+          <div class="form-card">
+            <!-- Brevo: put the form endpoint in data-endpoint to send submissions -->
+            <form class="form" data-sporevo-form data-endpoint="" novalidate>
+          <div class="field">
+            <label for="c-name">First, what’s your name?</label>
+            <input class="input" id="c-name" name="fields[PRENOM]" type="text" placeholder="My name" required autocomplete="given-name" aria-describedby="c-name-err">
+            <p class="field__error" id="c-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="c-org">Club or organization <span class="opt">(optional)</span></label>
+            <input class="input" id="c-org" name="fields[ORGANISATION]" type="text" placeholder="Club or organization" autocomplete="organization" aria-describedby="c-org-err">
+            <p class="field__error" id="c-org-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="c-sport">Main sport</label>
+            <select class="select" id="c-sport" name="fields[SPORT]" required aria-describedby="c-sport-err">
+              <option value="" disabled selected>Main sport</option>
+              <option>Soccer</option>
+              <option>Hockey</option>
+              <option>Swimming</option>
+              <option>Basketball</option>
+              <option>Biking</option>
+              <option>Volleyball</option>
+              <option>Baseball</option>
+              <option>Martial Arts</option>
+              <option>Dance</option>
+              <option>Winter Sports</option>
+              <option>Tennis &amp; Racquet Sports</option>
+              <option>Badminton</option>
+              <option>Gymnastics</option>
+              <option>Lacrosse</option>
+              <option>Athletics</option>
+              <option>Rugby</option>
+              <option>Golf</option>
+              <option>Skateboarding</option>
+              <option>Figure &amp; Speed Skating</option>
+              <option>Outdoor Sports</option>
+              <option>Ball or Field Hockey</option>
+              <option>Multisports</option>
+              <option>Other</option>
+            </select>
+            <p class="field__error" id="c-sport-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="c-city">City</label>
+            <input class="input" id="c-city" name="fields[VILLE]" type="text" placeholder="City" required autocomplete="address-level2" aria-describedby="c-city-err">
+            <p class="field__error" id="c-city-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input class="input" id="c-email" name="fields[email]" type="email" placeholder="you@gmail.com" required autocomplete="email" aria-describedby="c-email-err">
+            <p class="field__error" id="c-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="c-phone">Phone <span class="opt">(optional)</span></label>
+            <input class="input" id="c-phone" name="fields[SMS]" type="tel" placeholder="Phone" autocomplete="tel" aria-describedby="c-phone-err">
+            <p class="field__error" id="c-phone-err" aria-live="polite"></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="fields[OPT_IN]" value="true" required aria-describedby="optin-err">
+            <span class="check__box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><span class="check__text">I agree to receive emails from Sporevo about listing my camps. I can unsubscribe at any time.</span><span class="field__error" id="optin-err" aria-live="polite"></span></span>
+          </label>
+          <div class="form__actions">
+                <button class="btn btn--primary" type="submit">List my camp</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <div class="page__visual">
+        <img src="assets/coach1.webp" alt="Coach talking with young football players">
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div>
+          <p class="footer__label">About Sporevo</p>
+          <p class="footer__legal">
+            Sporevo is a trade name of VeGas Conseil Inc., PO Box 425, Summerland, BC V0H&nbsp;1Z0,
+            <a href="mailto:info@sporevo.com">info@sporevo.com</a>. The information you share with us is used only to send you these communications, suggest camps near you or help you list your camp. It is never sold. You can withdraw your consent at any time using the unsubscribe link in every email, or by writing to
+            <a href="mailto:confidentiality@sporevo.com">confidentiality@sporevo.com</a>.
+          </p>
+        </div>
+        <div class="footer__contact">
+          <p class="footer__label">Get started</p>
+          <a href="parents.html">For parents</a>
+          <a href="coaches.html">For coaches</a>
+          <a href="mailto:info@sporevo.com">Contact us</a>
+        </div>
+      </div>
+
+      <img class="footer__word" src="assets/footerWord.svg" width="1287" height="273" alt="" aria-hidden="true">
+      <div class="footer__spacer"></div>
+
+      <div class="footer__bottom">
+        <div class="footer__meta">
+          <span>© 2026 Sporevo. All rights reserved.</span>
+        </div>
+        <span class="pill-canada"><img src="assets/maple.svg" alt="">Proudly Canadian</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/forms.js"></script>
+</body>
+</html>
